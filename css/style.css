@@ -1086,3 +1086,9 @@ footer {
 footer > p {
     margin: 5px 0;
 }
+
+/* Educational Disclaimer */
+.educational-disclaimer {
+    font-size: 0.75rem;
+    font-style: italic;
+}
