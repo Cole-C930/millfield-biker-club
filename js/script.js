@@ -334,8 +334,36 @@ if (document.getElementById("contactForm")) {
 
         // Display Form Feedback
         if (valid) {
-            formMessage.textContent = "Your enquiry has been submitted successfully.";
+
+            // Create Enquiry Text
+            let enquiryText = "Millfield Biker Club\n";
+            enquiryText += "Website Enquiry\n\n";
+            enquiryText += "Name: " + fullName.value.trim() + "\n";
+            enquiryText += "Email: " + email.value.trim() + "\n\n";
+            enquiryText += "Enquiry:\n" + enquiry.value.trim();
+
+            // Create Text File
+            let enquiryFile = new Blob([enquiryText], {
+                type: "text/plain"
+            });
+
+            // Download Enquiry File
+            let downloadLink = document.createElement("a");
+            let fileURL = URL.createObjectURL(enquiryFile);
+
+            downloadLink.href = fileURL;
+            downloadLink.download = "enquiry.txt";
+            downloadLink.click();
+
+            URL.revokeObjectURL(fileURL);
+
+            // Display Confirmation Message
+            formMessage.textContent = "Enquiry sent successfully.";
             formMessage.style.color = "#A8E6A3";
+
+            // Clear Form After Submission
+            contactForm.reset();
+
         } else {
             formMessage.textContent = "Please correct the highlighted fields.";
             formMessage.style.color = "#FFB4B4";
