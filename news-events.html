@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<!-- Page Setup -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News &amp; Events | Millfield Biker Club</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="images/logo.png" alt="Millfield Biker Club logo" class="logo">
+        <h1>Millfield Biker Club</h1>
+    </header>
+
+    <!-- Navigation -->
+    <!-- Mobile Navigation Button -->
+    <button id="menuButton" type="button"
+            aria-expanded="false"
+            aria-controls="mainNav">
+        Menu &#9776;
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="services.html">Services</a>
+        <a href="news-events.html" class="active" aria-current="page">News &amp; Events</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="welcome">
+            <h2>News &amp; Events</h2>
+            <p>Keep up to date with club news, motorcycle events and special offers.</p>
+        </section>
+
+        <!-- Latest News -->
+        <section>
+            <h2>Latest News</h2>
+
+            <div class="news-list">
+
+                <!-- Club News -->
+                <div class="news-card">
+                    <img src="images/club-news.jpg" alt="Motorcycle club members at a gathering">
+                    <h3>Club News</h3>
+                    <p>We are welcoming new members with an interest in classic, vintage and antique motorcycles.</p>
+                    <a href="contact.html">Contact the Club</a>
+                </div>
+
+                <!-- Community News -->
+                <div class="news-card">
+                    <img src="images/community-news.jpg" alt="Motorcycles displayed at a community event">
+                    <h3>Community News</h3>
+                    <p>The club continues to support local community events and bring motorcycle enthusiasts together across Northern Ireland.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Motorcycle Events -->
+        <section>
+            <h2>Motorcycle Events</h2>
+            <p>Browse our upcoming and previous club events.</p>
+
+            <!-- Event Filters -->
+            <div class="category-filters" id="eventFilters">
+
+                <button type="button" class="event-filter active"
+                        data-event="all" aria-pressed="true">
+                    All Events
+                </button>
+
+                <button type="button" class="event-filter"
+                        data-event="upcoming" aria-pressed="false">
+                    Upcoming
+                </button>
+
+                <button type="button" class="event-filter"
+                        data-event="past" aria-pressed="false">
+                    Past Events
+                </button>
+
+            </div>
+
+            <!-- Event Results -->
+            <p id="eventResults" role="status">Showing 4 events</p>
+
+            <!-- Event Cards -->
+            <div class="news-list" id="eventList">
+
+                <!-- Upcoming Event -->
+                <div class="news-card event-card" data-event="upcoming">
+                    <img src="images/winter-meet.jpg" alt="Motorcycles parked at a club meeting">
+                    <h3>Winter Club Meet</h3>
+                    <p><strong>Date:</strong> 13 December 2026</p>
+                    <p><strong>Status:</strong> Upcoming</p>
+                    <p>An opportunity for members to meet and discuss their motorcycles over the winter period.</p>
+                </div>
+
+                <!-- Upcoming Event -->
+                <div class="news-card event-card" data-event="upcoming">
+                    <img src="images/spring-ride.jpg" alt="Motorcyclists travelling along a country road">
+                    <h3>Spring Club Ride</h3>
+                    <p><strong>Date:</strong> 21 March 2027</p>
+                    <p><strong>Status:</strong> Upcoming</p>
+                    <p>A group motorcycle ride through the Northern Ireland countryside.</p>
+                </div>
+
+                <!-- Past Event -->
+                <div class="news-card event-card" data-event="past">
+                    <img src="images/events.jpg" alt="Row of vintage motorcycles">
+                    <h3>Classic Motorcycle Show</h3>
+                    <p><strong>Date:</strong> 18 October 2026</p>
+                    <p><strong>Status:</strong> Past Event</p>
+                    <p>A display of classic and antique motorcycles from club members.</p>
+                </div>
+
+                <!-- Past Event -->
+                <div class="news-card event-card" data-event="past">
+                    <img src="images/charity-ride.jpg" alt="Group of motorcycles at a charity event">
+                    <h3>Charity Motorcycle Ride</h3>
+                    <p><strong>Date:</strong> 15 November 2026</p>
+                    <p><strong>Status:</strong> Past Event</p>
+                    <p>A club ride organised to support the local community.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="welcome">
+            <h2>Special Offers</h2>
+            <h3>10% Off Club Clothing</h3>
+            <p>Members can receive 10% off selected club clothing until 31 December 2026.</p>
+            <a href="merchandise.html">Browse Merchandise</a>
+        </section>
+
+        <!-- Event Reviews -->
+        <section>
+            <h2>Event Reviews</h2>
+
+            <div class="club-values">
+
+                <div>
+                    <h3>Classic Motorcycle Show</h3>
+                    <p>A successful event bringing members together to display their motorcycles and share their knowledge of motorcycle heritage.</p>
+                </div>
+
+                <div>
+                    <h3>Charity Motorcycle Ride</h3>
+                    <p>An enjoyable group ride with members coming together to support the local community.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <!-- Website Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3 class="footer-brand">Millfield Biker Club</h3>
+                <p>Classic, Vintage &amp; Antique Motorcycles</p>
+                <p>Northern Ireland</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="merchandise.html">Merchandise</a>
+                <a href="services.html">Services</a>
+                <a href="news-events.html">News &amp; Events</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>Membership Enquiries</p>
+                <p>General Enquiries</p>
+                <a href="contact.html">Get in Touch</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 Millfield Biker Club</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

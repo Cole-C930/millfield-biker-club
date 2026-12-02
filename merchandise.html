@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<!-- Page Setup -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merchandise | Millfield Biker Club</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="images/logo.png" alt="Millfield Biker Club logo" class="logo">
+        <h1>Millfield Biker Club</h1>
+    </header>
+
+    <!-- Navigation -->
+    <!-- Mobile Navigation Button -->
+    <button id="menuButton" type="button"
+            aria-expanded="false"
+            aria-controls="mainNav">
+        Menu &#9776;
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="merchandise.html" class="active" aria-current="page">Merchandise</a>
+        <a href="services.html">Services</a>
+        <a href="news-events.html">News &amp; Events</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="welcome">
+            <h2>Club Merchandise</h2>
+            <p>Browse our range of motorcycle clothing, accessories and club merchandise.</p>
+        </section>
+
+        <!-- Merchandise Search and Sorting -->
+        <section class="merchandise-controls">
+
+            <div class="search-controls">
+                <div>
+                    <label for="productSearch">Search Merchandise</label>
+                    <input type="search" id="productSearch"
+                           placeholder="Search products">
+                </div>
+
+                <div>
+                    <label for="priceSort">Sort by Price</label>
+                    <select id="priceSort">
+                        <option value="default">Default</option>
+                        <option value="low">Low to High</option>
+                        <option value="high">High to Low</option>
+                    </select>
+                </div>
+
+                <button type="button" id="resetFilters">Reset</button>
+            </div>
+
+            <!-- Merchandise Category Filters -->
+            <div class="category-filters">
+                <button type="button" class="filter-button active"
+                        data-category="all" aria-pressed="true">
+                    All
+                </button>
+
+                <button type="button" class="filter-button"
+                        data-category="badges" aria-pressed="false">
+                    Badges
+                </button>
+
+                <button type="button" class="filter-button"
+                        data-category="helmets" aria-pressed="false">
+                    Helmets
+                </button>
+
+                <button type="button" class="filter-button"
+                        data-category="handlebars" aria-pressed="false">
+                    Handlebars
+                </button>
+
+                <button type="button" class="filter-button"
+                        data-category="clothes" aria-pressed="false">
+                    Clothes
+                </button>
+
+                <button type="button" class="filter-button"
+                        data-category="gloves" aria-pressed="false">
+                    Gloves
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Search Results -->
+        <p id="productResults" role="status">Showing 6 products</p>
+
+        <!-- Merchandise Products -->
+        <section class="product-list" id="productList"
+                 aria-label="Merchandise products">
+
+            <!-- Club Badge -->
+            <div class="product-card" data-category="badges" data-price="5">
+                <img src="images/logo.png" alt="Millfield Biker Club badge design">
+                <h3>Club Badge</h3>
+                <p>Motorcycle club badge suitable for jackets and bags.</p>
+                <p class="product-price">&pound;5.00</p>
+            </div>
+
+            <!-- Classic Helmet -->
+            <div class="product-card" data-category="helmets" data-price="85">
+                <img src="images/helmet.jpg" alt="Classic motorcycle helmet">
+                <h3>Classic Helmet</h3>
+                <p>Traditional style motorcycle helmet.</p>
+                <p class="product-price">&pound;85.00</p>
+            </div>
+
+            <!-- Chrome Handlebars -->
+            <div class="product-card" data-category="handlebars" data-price="45">
+                <img src="images/handlebars.jpg" alt="Chrome motorcycle handlebars">
+                <h3>Chrome Handlebars</h3>
+                <p>Chrome handlebars with a classic motorcycle design.</p>
+                <p class="product-price">&pound;45.00</p>
+            </div>
+
+            <!-- Club T-Shirt -->
+            <div class="product-card" data-category="clothes" data-price="20">
+                <img src="images/tshirt.jpg" alt="Motorcycle club T-shirt">
+                <h3>Club T-Shirt</h3>
+                <p>Casual motorcycle club T-shirt for everyday wear.</p>
+                <p class="product-price">&pound;20.00</p>
+            </div>
+
+            <!-- Riding Gloves -->
+            <div class="product-card" data-category="gloves" data-price="30">
+                <img src="images/gloves.jpg" alt="Motorcycle riding gloves">
+                <h3>Riding Gloves</h3>
+                <p>Motorcycle riding gloves with a traditional design.</p>
+                <p class="product-price">&pound;30.00</p>
+            </div>
+
+            <!-- Club Hoodie -->
+            <div class="product-card" data-category="clothes" data-price="35">
+                <img src="images/hoodie.jpg" alt="Motorcycle club hoodie">
+                <h3>Club Hoodie</h3>
+                <p>Comfortable motorcycle club hoodie for everyday wear.</p>
+                <p class="product-price">&pound;35.00</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <!-- Website Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3 class="footer-brand">Millfield Biker Club</h3>
+                <p>Classic, Vintage &amp; Antique Motorcycles</p>
+                <p>Northern Ireland</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="merchandise.html">Merchandise</a>
+                <a href="services.html">Services</a>
+                <a href="news-events.html">News &amp; Events</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>Membership Enquiries</p>
+                <p>General Enquiries</p>
+                <a href="contact.html">Get in Touch</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 Millfield Biker Club</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

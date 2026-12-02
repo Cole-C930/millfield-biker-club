@@ -1,0 +1,1088 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=block');
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    background-color: #FFFFFF;
+    color: #1C1C1C;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Heading Styles */
+h1 {
+    font-size: 2.25rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.375rem;
+}
+
+/* Header Styling */
+header {
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+    header h1 {
+        margin: 0;
+        font-family: 'Metal Mania', Impact, sans-serif;
+        font-weight: normal;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+/* Club Logo Styling */
+.logo {
+    width: 110px;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* Navigation Styling */
+nav {
+    background-color: #1C1C1C;
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #C2521F;
+    border-bottom: 3px solid #C2521F;
+}
+
+    nav a {
+        color: #FFFFFF;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        padding: 10px 15px;
+    }
+
+        /* Navigation Hover and Focus */
+        nav a:hover,
+        nav a:focus {
+            background-color: #C2521F;
+            text-decoration: underline;
+        }
+
+        /* Active Navigation Link */
+        nav a.active {
+            border-bottom: 3px solid #C2521F;
+        }
+
+/* Mobile Navigation Button */
+#menuButton {
+    display: none;
+    width: 100%;
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Main Content Styling */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 30px;
+}
+
+/* Motorcycle Carousel Styling */
+.carousel {
+    position: relative;
+    background-color: #1C1C1C;
+    overflow: hidden;
+}
+
+    /* Carousel Image Styling */
+    .carousel img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+        display: block;
+    }
+
+/* Carousel Text Styling */
+.carousel-text {
+    position: absolute;
+    top: 30%;
+    left: 8%;
+    max-width: 28%;
+    background-color: rgba(28, 28, 28, 0.85);
+    color: #FFFFFF;
+    padding: 15px;
+    border-left: 4px solid #C2521F;
+}
+
+    .carousel-text h2 {
+        margin: 0 0 10px;
+        font-size: 1.75rem;
+        line-height: 1.2;
+    }
+
+    .carousel-text p {
+        margin: 0;
+    }
+
+/* Carousel Navigation Buttons */
+#prevButton, #nextButton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Previous and Next Button Positions */
+#prevButton {
+    left: 10px;
+}
+
+#nextButton {
+    right: 10px;
+}
+
+/* Carousel Button Hover and Focus */
+.carousel button:hover,
+.carousel button:focus {
+    background-color: #C2521F;
+}
+
+/* Carousel Indicator Dots */
+.carousel-dots {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Individual Indicator Dots */
+.dot {
+    width: 14px;
+    height: 14px;
+    background-color: #FFFFFF;
+    border: 1px solid #1C1C1C;
+    border-radius: 50%;
+    margin: 0 5px;
+    padding: 0;
+    cursor: pointer;
+}
+
+    /* Active Indicator Dot */
+    .dot.active {
+        background-color: #C2521F;
+    }
+
+    /* Indicator Dot Hover and Focus */
+    .dot:hover,
+    .dot:focus {
+        background-color: #C2521F;
+        outline: 2px solid #1C1C1C;
+    }
+
+/* Welcome Section Styling */
+.welcome {
+    text-align: center;
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border-bottom: 4px solid #C2521F;
+    padding: 40px 20px;
+}
+
+    .welcome p {
+        max-width: 700px;
+        margin: 0 auto 20px;
+    }
+
+    /* Welcome Heading Styling */
+    .welcome h2 {
+        font-size: 2.25rem;
+        margin: 0 0 15px;
+    }
+
+    .welcome h3 {
+        color: #FFFFFF;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin: 0 0 20px;
+    }
+
+    /* Welcome Button Styling */
+    .welcome a {
+        display: inline-block;
+        background-color: #C2521F;
+        color: #FFFFFF;
+        padding: 12px 25px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        .welcome a:hover,
+        .welcome a:focus {
+            background-color: #FFFFFF;
+            color: #1C1C1C;
+        }
+
+/* Featured Content Styling */
+.featured {
+    display: flex;
+    gap: 20px;
+}
+
+    /* Featured Card Styling */
+    .featured div {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border: 1px solid #D5D5D5;
+        border-bottom: 4px solid #C2521F;
+        padding: 0 0 25px;
+        border-radius: 6px;
+        overflow: hidden;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .featured h3 {
+        color: #1C1C1C;
+        margin: 20px 0 10px;
+    }
+
+    .featured p {
+        padding: 0 20px;
+        margin: 0 0 20px;
+    }
+
+    /* Featured Card Images */
+    .featured img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+        display: block;
+    }
+
+        /* Featured Image Positions */
+        .featured img[src="images/about-vintage.jpg"] {
+            object-position: center 65%;
+        }
+
+        .featured img[src="images/merchandise.jpg"] {
+            object-position: center 75%;
+        }
+
+        .featured img[src="images/services.jpg"] {
+            object-position: center 50%;
+        }
+
+        .featured img[src="images/events.jpg"] {
+            object-position: center 35%;
+        }
+
+    /* Featured Card Links */
+    .featured a {
+        color: #FFFFFF;
+        font-weight: bold;
+        display: inline-block;
+        background-color: #C2521F;
+        padding: 10px 20px;
+        text-decoration: none;
+        margin-top: auto;
+    }
+
+        /* Featured Card Button Hover and Focus */
+        .featured a:hover,
+        .featured a:focus {
+            background-color: #1C1C1C;
+        }
+
+/* Footer Styling */
+footer {
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid #C2521F;
+}
+
+/* Footer Content Layout */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+    text-align: left;
+    border-bottom: 1px solid #C2521F;
+}
+
+    .footer-content div {
+        flex: 1;
+    }
+
+/* Footer Links */
+footer a {
+    color: #FFFFFF;
+    margin: 0 0 8px;
+    display: block;
+    text-decoration: none;
+}
+
+    /* Footer Link Hover and Focus */
+    footer a:hover,
+    footer a:focus {
+        text-decoration: underline;
+    }
+
+/* Copyright Styling */
+footer p {
+    font-size: 0.875rem;
+}
+
+/* Club History Layout */
+.club-history {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #D5D5D5;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+}
+
+    /* Club History Image */
+    .club-history img {
+        width: 45%;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    /* Club History Text */
+    .club-history div {
+        flex: 1;
+    }
+
+    .club-history h2 {
+        margin-top: 0;
+    }
+
+/* Club Mission and Values Layout */
+.club-values {
+    display: flex;
+    gap: 20px;
+}
+
+    /* Mission and Values Cards */
+    .club-values div {
+        flex: 1;
+        background-color: #1C1C1C;
+        color: #FFFFFF;
+        padding: 25px;
+        border-bottom: 4px solid #C2521F;
+        border-radius: 6px;
+    }
+
+    .club-values h2 {
+        margin-top: 0;
+    }
+
+    .club-values p {
+        margin-bottom: 0;
+    }
+
+/* Service Card Layout */
+.service-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    border: 1px solid #D5D5D5;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+}
+
+    /* Service Card Images */
+    .service-card img {
+        width: 40%;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    /* Service Card Text */
+    .service-card div {
+        flex: 1;
+    }
+
+    .service-card h2 {
+        margin-top: 0;
+    }
+
+    /* Service Enquiry Buttons */
+    .service-card a {
+        display: inline-block;
+        background-color: #C2521F;
+        color: #FFFFFF;
+        padding: 10px 20px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        /* Service Button Hover and Focus */
+        .service-card a:hover,
+        .service-card a:focus {
+            background-color: #1C1C1C;
+        }
+
+/* Merchandise Controls */
+.merchandise-controls {
+    background-color: #F5F5F5;
+    padding: 20px;
+    border: 1px solid #D5D5D5;
+    border-radius: 6px;
+}
+
+/* Search and Sorting Layout */
+.search-controls {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+    .search-controls div {
+        flex: 1;
+    }
+
+    /* Search and Sorting Labels */
+    .search-controls label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    /* Search and Sorting Fields */
+    .search-controls input,
+    .search-controls select {
+        width: 100%;
+        padding: 10px;
+        font-family: Arial, sans-serif;
+        font-size: 1rem;
+        border: 1px solid #767676;
+        box-sizing: border-box;
+    }
+
+/* Category Filter Layout */
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Merchandise Buttons */
+.filter-button,
+#resetFilters {
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    /* Active Category Button */
+    .filter-button.active {
+        background-color: #C2521F;
+    }
+
+    /* Merchandise Button Hover and Focus */
+    .filter-button:hover,
+    .filter-button:focus,
+    #resetFilters:hover,
+    #resetFilters:focus {
+        background-color: #C2521F;
+        text-decoration: underline;
+    }
+
+/* Merchandise Results */
+#productResults {
+    font-weight: bold;
+}
+
+/* Merchandise Product Layout */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Merchandise Product Cards */
+.product-card {
+    width: calc((100% - 40px) / 3);
+    box-sizing: border-box;
+    border: 1px solid #D5D5D5;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+    /* Merchandise Product Images */
+    .product-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        flex-shrink: 0;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+    }
+
+        /* Club Badge Image */
+        .product-card img[src="images/logo.png"] {
+            object-fit: contain;
+            background-color: #1C1C1C;
+        }
+
+        /* Helmet Image Position */
+        .product-card img[src="images/helmet.jpg"] {
+            object-position: center 38%;
+        }
+
+        /* Handlebar Image Position */
+        .product-card img[src="images/handlebars.jpg"] {
+            object-position: center 35%;
+        }
+
+        /* Hoodie Image Position */
+        .product-card img[src="images/hoodie.jpg"] {
+            object-position: center 25%;
+        }
+
+    /* Merchandise Product Text */
+    .product-card h3 {
+        margin: 15px 10px 10px;
+    }
+
+    .product-card p {
+        padding: 0 15px;
+    }
+
+/* Merchandise Product Prices */
+.product-price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* News and Events Layout */
+.news-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* News and Event Cards */
+.news-card {
+    width: calc((100% - 20px) / 2);
+    box-sizing: border-box;
+    border: 1px solid #D5D5D5;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+    /* News and Event Images */
+    .news-card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* News and Event Text */
+    .news-card h3 {
+        margin: 20px 20px 10px;
+    }
+
+    .news-card p {
+        margin: 10px 20px;
+    }
+
+    /* News Card Links */
+    .news-card a {
+        display: inline-block;
+        background-color: #C2521F;
+        color: #FFFFFF;
+        padding: 10px 20px;
+        margin: 10px 20px 0;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        /* News Link Hover and Focus */
+        .news-card a:hover,
+        .news-card a:focus {
+            background-color: #1C1C1C;
+        }
+
+/* Event Filter Buttons */
+.event-filter {
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    /* Active Event Filter */
+    .event-filter.active {
+        background-color: #C2521F;
+    }
+
+    /* Event Filter Hover and Focus */
+    .event-filter:hover,
+    .event-filter:focus {
+        background-color: #C2521F;
+        text-decoration: underline;
+    }
+
+/* Event Results */
+#eventResults {
+    font-weight: bold;
+}
+
+/* Contact Page Layout */
+.contact-layout {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Contact Form Styling */
+.contact-form {
+    flex: 2;
+    padding: 30px;
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+    min-width: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+    .contact-form h2 {
+        margin-top: 0;
+    }
+
+    /* Contact Form Labels */
+    .contact-form label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    /* Contact Form Fields */
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 12px;
+        background-color: #F5F5F5;
+        color: #1C1C1C;
+        font-family: Arial, sans-serif;
+        font-size: 1rem;
+        border: 1px solid #767676;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+
+    .contact-form textarea {
+        resize: vertical;
+    }
+
+        /* Form Field Focus */
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: 3px solid #C2521F;
+        }
+
+    /* Form Submit Button */
+    .contact-form button {
+        background-color: #C2521F;
+        color: #FFFFFF;
+        padding: 14px 25px;
+        font-size: 1rem;
+        font-weight: bold;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+        .contact-form button:hover,
+        .contact-form button:focus {
+            background-color: #FFFFFF;
+            color: #1C1C1C;
+        }
+
+/* Form Validation Errors */
+.form-error {
+    color: #FFB4B4;
+    font-size: 0.875rem;
+    margin: 5px 0 20px;
+}
+
+.contact-form .invalid {
+    border: 2px solid #B00020;
+}
+
+/* Form Feedback */
+#formMessage {
+    font-weight: bold;
+    margin-top: 15px;
+    color: #FFFFFF;
+}
+
+/* Contact Information */
+.contact-details {
+    flex: 1;
+    min-width: 0;
+    background-color: #F5F5F5;
+    color: #1C1C1C;
+    padding: 0 25px 25px;
+    border: 1px solid #D5D5D5;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+    /* Contact Information Heading */
+    .contact-details h2 {
+        background-color: #1C1C1C;
+        color: #FFFFFF;
+        padding: 20px 15px;
+        margin: 0 -25px 25px;
+        text-align: center;
+        border-bottom: 3px solid #C2521F;
+    }
+
+    /* Contact Information Subheadings */
+    .contact-details h3 {
+        color: #A34218;
+        margin-top: 20px;
+        margin-bottom: 8px;
+    }
+
+    /* Contact Information Dividers */
+    .contact-details p {
+        margin-top: 0;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #D5D5D5;
+        margin-bottom: 15px;
+    }
+
+        .contact-details p:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+    /* Contact Information Links */
+    .contact-details a {
+        color: #1C1C1C;
+        overflow-wrap: break-word;
+    }
+
+        .contact-details a:hover,
+        .contact-details a:focus {
+            color: #A34218;
+        }
+
+/* Prototype Information */
+.prototype-note {
+    font-size: 0.875rem;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Map and Directions */
+.location-section {
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 4px solid #C2521F;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+    /* Map Section Heading */
+    .location-section h2 {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
+    /* Map Description */
+    .location-section p {
+        margin-bottom: 25px;
+    }
+
+    /* Google Maps Styling */
+    .location-section iframe {
+        width: 100%;
+        height: 350px;
+        border: none;
+        display: block;
+        border-radius: 6px;
+        margin-bottom: 25px;
+    }
+
+    /* Directions Button */
+    .location-section a {
+        display: inline-block;
+        background-color: #C2521F;
+        color: #FFFFFF;
+        padding: 14px 30px;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 4px;
+    }
+
+        /* Directions Button Hover and Focus */
+        .location-section a:hover,
+        .location-section a:focus {
+            background-color: #FFFFFF;
+            color: #1C1C1C;
+        }
+
+/* Mobile Layout */
+@media screen and (max-width: 768px) {
+
+    /* Mobile Navigation Button */
+    #menuButton {
+        display: block;
+    }
+
+    /* Mobile Navigation Links */
+    #mainNav {
+        display: none;
+    }
+
+        #mainNav.open {
+            display: block;
+        }
+
+        #mainNav a {
+            display: block;
+        }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+        header h1 {
+            font-size: 1.75rem;
+        }
+
+    .logo {
+        width: 80px;
+    }
+
+    .carousel img {
+        height: 250px;
+    }
+
+    #prevButton, #nextButton {
+        padding: 10px;
+        font-size: 1.25rem;
+    }
+
+    nav a {
+        padding: 8px 10px;
+    }
+
+    .featured {
+        flex-direction: column;
+    }
+
+    /* Mobile Footer Layout */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    /* Mobile Carousel Text */
+    .carousel-text {
+        display: none;
+    }
+
+    /* Mobile Club History Layout */
+    .club-history {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+        .club-history img {
+            width: 100%;
+            height: 220px;
+        }
+
+    /* Mobile Mission and Values Layout */
+    .club-values {
+        flex-direction: column;
+    }
+
+    /* Mobile Service Card Layout */
+    .service-card {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+        .service-card img {
+            width: 100%;
+            height: 220px;
+        }
+
+    /* Mobile Search and Sorting Layout */
+    .search-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Mobile Merchandise Layout */
+    .product-list {
+        gap: 10px;
+    }
+
+    .product-card {
+        width: calc((100% - 10px) / 2);
+    }
+
+        .product-card h3 {
+            font-size: 1.125rem;
+        }
+
+        .product-card p {
+            padding: 0 10px;
+        }
+
+    /* Mobile News and Events Layout */
+    .news-list {
+        flex-direction: column;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+        .news-card img {
+            height: 200px;
+        }
+
+    /* Mobile Contact Layout */
+    .contact-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-details {
+        padding: 0 20px 20px;
+    }
+
+        .contact-details h2 {
+            margin: 0 -20px 20px;
+        }
+
+    /* Mobile Map Layout */
+    .location-section {
+        padding: 20px;
+    }
+
+        .location-section iframe {
+            height: 280px;
+        }
+
+        .location-section a {
+            padding: 12px 15px;
+        }
+}
+
+/* Footer Club Branding */
+.footer-brand {
+    font-family: 'Metal Mania', Impact, sans-serif;
+    font-weight: normal;
+    font-size: 1.5rem;
+}
+
+/* Compact Footer Styling */
+footer {
+    padding: 15px 20px;
+    font-size: 0.875rem;
+}
+
+.footer-content {
+    gap: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+    .footer-content h3 {
+        font-size: 1.125rem;
+        margin: 0 0 10px;
+    }
+
+    .footer-content p {
+        margin: 4px 0;
+    }
+
+    .footer-content a {
+        font-size: 0.875rem;
+        margin: 3px 0;
+        padding: 0;
+    }
+
+    .footer-content .footer-brand {
+        font-size: 1.25rem;
+    }
+
+footer > p {
+    margin: 5px 0;
+}
