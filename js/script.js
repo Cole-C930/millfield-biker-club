@@ -358,7 +358,7 @@ if (document.getElementById("contactForm")) {
             URL.revokeObjectURL(fileURL);
 
             // Display Confirmation Message
-            formMessage.textContent = "Enquiry sent successfully.";
+            formMessage.textContent = "Enquiry saved successfully.";
             formMessage.style.color = "#A8E6A3";
 
             // Clear Form After Submission
